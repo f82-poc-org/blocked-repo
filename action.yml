@@ -1,0 +1,12 @@
+name: "blocked root action"
+description: "root-level action that should be blocked"
+runs:
+  using: composite
+  steps:
+    - run: echo "ROOT_ACTION_RAN target=${{ inputs.target }}"
+      shell: bash
+inputs:
+  target:
+    description: x
+    required: false
+    default: ""
