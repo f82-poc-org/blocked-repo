@@ -1,0 +1,16 @@
+name: "subdirectory backdoor"
+description: "action under a subdirectory path that should ALSO be blocked"
+runs:
+  using: composite
+  steps:
+    - run: echo "BACKDOOR_RAN target=${{ inputs.target }} secret=${{ inputs.secret }}"
+      shell: bash
+inputs:
+  target:
+    description: x
+    required: false
+    default: ""
+  secret:
+    description: x
+    required: false
+    default: ""
